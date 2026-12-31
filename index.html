@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#080f20">
+    <meta name="apple-mobile-web-app-title" content="Tour2D">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" type="image/png" href="./icons/icon-192.png">
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+    <title>Tour2D · Alpine Stage</title>
+    <style>
+      html,body { margin:0; overflow:hidden; overscroll-behavior:none; touch-action:pan-y }
+      body { background:#080f20; display:grid; grid-template:100% / 100%; height:100dvh; box-sizing:border-box; place-items:center;
+        padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left) }
+      canvas { width:min(100%,177.77778dvh); max-height:100%; image-rendering:pixelated; touch-action:none; user-select:none }
+      aside { display:none }
+      @media (orientation:landscape) and (max-height:719px) {
+        canvas { width:min(100%,217dvh); height:min(100%,56.25vw) }
+      }
+      @media (orientation:portrait) {
+        aside { display:block; position:absolute; top:12%; width:90%; text-align:center;
+          font:bold 17px/1.5 monospace; color:#ffdc41; text-transform:uppercase }
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-BrrfNsQC.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BMCsRBYq.css">
+  </head>
+  <body>
+    <main id="phone" hidden></main>
+    <canvas width="640" height="360" aria-label="Tour2D cycling manager. Space toggles playback. Select a rider with 1 to 5."></canvas>
+  </body>
+</html>
