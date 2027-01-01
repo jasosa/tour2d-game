@@ -1,6 +1,6 @@
 // Offline copy of the hosted game. The build replaces both constants, see vite.config.ts.
-const version='35647f3e3e9a'
-const files=["./","assets/index-CYKnnZPt.css","assets/index-D-wMaG4Z.js","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","manifest.webmanifest"]
+const version='aab6e66e811f'
+const files=["./","assets/index-BxzgYE9w.css","assets/index-by1p0V7n.js","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","manifest.webmanifest"]
 
 // One origin can host several sites, so only touch caches of this folder.
 const family='tour2d:'+self.registration.scope+':'
